@@ -12,3 +12,8 @@ Please follow the steps below:
 7. Push Changes to remote origin
 8. Take a screenshot of your GitHub forked repo with your README and **submit on Canvas to recieve a participation grade**
 
+GOEM - Garry Oak Ecosystem Mapping 
+Overview
+GOEM provides a workflow for classifing and mapping Garry Oak by the analysis of LiDAR and Multi-spectral imagry.
+
+Contact info: wjjason666666@gmail.com
